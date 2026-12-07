@@ -1,4 +1,4 @@
-# Athi CPNS 2026 — Persiapan Papa
+# Persiapan CPNS 2026
 
 Aplikasi belajar dan checklist pribadi untuk persiapan seleksi CPNS 2026 pada target formasi:
 
